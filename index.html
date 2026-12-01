@@ -223,7 +223,7 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <ul class="due-col"><li>App con il nome e il logo del tuo salone</li><li>Gestionale per te e lo staff</li><li>Prenotazioni e clienti illimitati</li><li>Fidelity Card a punti e galleria</li><li>Promemoria, avvisi e comunicazioni</li><li>Importazione dei clienti dal vecchio gestionale</li><li>QR code e materiale per i clienti</li><li>Aggiornamenti e assistenza inclusi</li></ul>
   <a class="bt" href="#contatti">Richiedi una demo gratuita</a>
  </div>
- <p class="nota">Tutti i prezzi sono IVA esclusa (IVA 22% da aggiungere). Gli account sviluppatore degli store (Google Play e App Store), se l’app viene pubblicata a nome del salone, sono a parte. Preventivi personalizzati per saloni con più sedi.</p>
+ <p class="nota">Tutti i prezzi sono IVA esclusa (IVA 22% da aggiungere). Preventivi personalizzati per saloni con più sedi.</p>
 </div></section>
 
 <section id="faq" style="padding-top:20px"><div class="w">
@@ -232,21 +232,16 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  <details><summary>Ci sono commissioni sulle prenotazioni?</summary><p>No. Paghi solo il canone di 500 € + IVA all’anno, senza costi di attivazione. Ogni prenotazione e ogni cliente restano tuoi.</p></details>
  <details><summary>Posso portare i clienti del mio vecchio gestionale?</summary><p>Sì. Esporta la lista clienti (anche in CSV o Excel) e la importiamo noi. Chi si registra nell’app con lo stesso numero viene collegato da solo alla sua scheda.</p></details>
  <details><summary>Quanto tempo serve per partire?</summary><p>Di solito pochi giorni per avere app e gestionale da provare. La pubblicazione sugli store dipende dai tempi di verifica di Google e Apple.</p></details>
- <details><summary>Chi è il titolare dei dati dei clienti?</summary><p>Il salone. I dati sono conservati su server sicuri in un progetto dedicato al tuo salone, separato da quelli degli altri. Ti forniamo i testi di privacy e termini da adattare alla tua attività.</p></details>
- <details><summary>E se voglio smettere?</summary><p>Il servizio è annuale e lo paghi come preferisci, ogni mese o ogni sei mesi. In ogni caso il tuo nome, il tuo logo e i dati dei tuoi clienti restano tuoi.</p></details>
+ <details><summary>Chi è il titolare dei dati dei clienti?</summary><p>Per i dati degli utenti dell’app il titolare è Eurogestion. Il salone riceve i dati delle prenotazioni e del profilo dei propri clienti e li usa per gestire appuntamenti e clienti, come titolare autonomo. I dati sono conservati su server sicuri in un progetto dedicato al tuo salone, separato da quelli degli altri. Informativa privacy e termini li pubblica Eurogestion; dal gestionale puoi aggiungere informazioni sulla tua attività.</p></details>
 </div></section>
 
 <section id="contatti" class="scura"><div class="w contatti">
- <div class="tit" style="margin:0"><h2>Vediamo insieme la tua app.</h2><p>Lasciaci i tuoi dati: ti mostriamo una demo con il nome del tuo salone e rispondiamo a ogni domanda, senza impegno.</p>
-  <p class="mute" style="margin-top:22px">Oppure scrivici direttamente:<br><a href="mailto:info@eurogestionradix.it">info@eurogestionradix.it</a></p></div>
- <form id="modulo">
-  <div class="due"><label>Nome e cognome<input name="nome" required autocomplete="name"></label><label>Nome del salone<input name="salone" required></label></div>
-  <div class="due"><label>Telefono<input name="tel" type="tel" required autocomplete="tel"></label><label>Città<input name="citta"></label></div>
-  <label>Tipo di attività<select name="tipo"><option>Barbiere</option><option>Parrucchiere</option><option>Centro estetico</option><option>Onicotecnica / make-up</option><option>Altro</option></select></label>
-  <label>Messaggio (facoltativo)<textarea name="msg" placeholder="Quanti operatori siete, che gestionale usate oggi…"></textarea></label>
-  <label class="chk"><input type="checkbox" required> Accetto che i miei dati siano usati solo per ricontattarmi su questa richiesta.</label>
-  <button class="bt" type="submit">Invia la richiesta</button>
- </form>
+ <div class="tit" style="margin:0"><h2>Vediamo insieme la tua app.</h2><p>Scrivici su Telegram: ti mostriamo una demo con il nome del tuo salone e rispondiamo a ogni domanda, senza impegno.</p>
+  <p class="mute" style="margin-top:22px">Non usi Telegram? Scrivici direttamente:<br><a href="mailto:info@eurogestionradix.it">info@eurogestionradix.it</a></p></div>
+ <div id="telegram" style="background:#28251F;border:1px solid #3A352D;border-radius:26px;padding:26px;text-align:center">
+  <a class="bt" style="background:var(--acc);color:#fff" href="https://t.me/EurogestionAppBot?start=sito" target="_blank" rel="noopener">Richiedi una demo su Telegram</a>
+  <p class="mute" style="margin:14px 0 0">Ti risponde il nostro assistente automatico, che raccoglie le informazioni sul tuo salone. Per le decisioni ti contattiamo noi. <a href="/privacy.html" style="color:var(--chiaro)">Privacy</a></p>
+ </div>
 </div></section>
 </main>
 
@@ -267,14 +262,6 @@ document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click
   const id = a.getAttribute('href').slice(1), el = id ? document.getElementById(id) : null;
   e.preventDefault(); if (el) el.scrollIntoView({ behavior: 'smooth' }); else scrollTo({ top: 0, behavior: 'smooth' });
 }));
-/* il modulo apre una email già compilata: nessun dato viene salvato sul sito */
-const CONTATTO = 'info@eurogestionradix.it';
-document.getElementById('modulo').addEventListener('submit', e => {
-  e.preventDefault();
-  const f = new FormData(e.target), r = k => (f.get(k) || '').toString().trim();
-  const testo = `Richiesta demo Radix Salon\n\nNome: ${r('nome')}\nSalone: ${r('salone')}\nTelefono: ${r('tel')}\nCittà: ${r('citta')}\nAttività: ${r('tipo')}\n\n${r('msg')}`;
-  location.href = 'mailto:' + CONTATTO + '?subject=' + encodeURIComponent('Richiesta demo – ' + r('salone')) + '&body=' + encodeURIComponent(testo);
-});
 /* video: parte da solo (senza audio) quando è visibile, si ferma quando esce dallo schermo */
 const spot = document.getElementById('spot'), audio = document.getElementById('audio');
 const ridotto = matchMedia('(prefers-reduced-motion: reduce)').matches;
