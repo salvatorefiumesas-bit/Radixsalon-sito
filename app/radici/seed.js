@@ -124,13 +124,14 @@ Ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 ("GDPR") e del D.L
 - Dati dell'account: nome, cognome, indirizzo email, numero di telefono e, se scegli di caricarla, la foto del profilo.
 - Se accedi con Google: nome, email e immagine del profilo che Google ci comunica con il tuo consenso.
 - Dati delle prenotazioni: servizi scelti, operatore, data, ora, durata, prezzo indicativo, eventuali note che scrivi e lo stato della prenotazione (confermata o annullata).
+- Se richiedi un pacchetto di servizi: il pacchetto scelto, la quantità, il prezzo, la data della richiesta e del pagamento in salone, i servizi utilizzati e la scadenza.
 - Data e ora in cui hai accettato i Termini e questa Informativa.
 - Se attivi le notifiche: il codice del tuo telefono necessario a consegnarle e la tua scelta su promozioni e offerte, con data e ora.
 - Dati tecnici strettamente necessari al funzionamento (identificativo dell'account, dati di accesso, indirizzo IP nei registri di sicurezza dei fornitori).
 Non trattiamo dati sanitari o altre categorie particolari di dati. Ti chiediamo di non inserirli nelle note.
 
 ## 3. Perché li trattiamo e su quale base giuridica
-a) Creare e gestire il tuo account e le tue prenotazioni, mostrarti gli orari disponibili, ricordarti gli appuntamenti e contattarti in caso di modifiche o annullamenti. Base giuridica: esecuzione del servizio richiesto (art. 6.1.b GDPR).
+a) Creare e gestire il tuo account, le tue prenotazioni e i pacchetti di servizi che richiedi, mostrarti gli orari disponibili, ricordarti gli appuntamenti e contattarti in caso di modifiche o annullamenti. Base giuridica: esecuzione del servizio richiesto (art. 6.1.b GDPR).
 b) Adempiere agli obblighi di legge, ad esempio fiscali e contabili. Base giuridica: obbligo legale (art. 6.1.c GDPR).
 c) Garantire la sicurezza dell'app, prevenire abusi e tutelare i diritti del Titolare. Base giuridica: legittimo interesse (art. 6.1.f GDPR).
 d) Conservare la prova dell'accettazione dei Termini e dell'Informativa. Base giuridica: legittimo interesse e obbligo di responsabilizzazione (art. 5.2 GDPR).
@@ -142,7 +143,7 @@ I tuoi dati non sono usati per pubblicità di terzi, non sono venduti e non sono
 Nome, cognome, email e telefono sono necessari per prenotare: senza non è possibile fornire il servizio. La foto del profilo e le note sono facoltative.
 
 ## 5. Come trattiamo i dati e chi li riceve
-I dati sono trattati con strumenti elettronici e misure di sicurezza adeguate. Possono accedervi il Titolare e il personale del Salone autorizzato. Il Salone usa i dati solo per gestire i tuoi appuntamenti, la Fidelity Card e gli avvisi.
+I dati sono trattati con strumenti elettronici e misure di sicurezza adeguate. Possono accedervi il Titolare e il personale del Salone autorizzato. Il Salone usa i dati solo per gestire i tuoi appuntamenti, la Fidelity Card, i pacchetti di servizi e gli avvisi.
 Per far funzionare l'app ci serviamo di fornitori che agiscono come responsabili del trattamento:
 - Google Ireland Limited (Google Firebase): autenticazione, archiviazione dei dati e consegna delle notifiche. Il database si trova in data center dell'Unione Europea; i dati di accesso degli utenti (Firebase Authentication) sono trattati da Google negli Stati Uniti, nel rispetto del capo V del GDPR.
 - Cloudflare, Inc.: preparazione e invio delle notifiche, se le attivi. Conserva il testo del messaggio e il codice del telefono solo fino all'invio, e un elenco tecnico dei messaggi già inviati per 130 giorni.
@@ -153,6 +154,7 @@ I dati non sono diffusi. Possono essere comunicati alle autorità solo se richie
 ## 6. Per quanto tempo li conserviamo
 - Dati dell'account: finché l'account resta attivo. Se cancelli il profilo, i dati dell'account e la foto vengono eliminati.
 - Prenotazioni: per il tempo necessario a gestirle e, per lo storico, per un massimo di 24 mesi dall'appuntamento.
+- Pacchetti di servizi: per un massimo di 24 mesi dalla loro fine (servizi esauriti, scadenza o annullamento).
 - Prova del consenso a Termini e Informativa: per la durata dell'account e fino a 24 mesi dopo la sua cancellazione.
 - Dati necessari agli obblighi fiscali: per il tempo previsto dalla legge (fino a 10 anni).
 
@@ -177,7 +179,7 @@ window.RADICI_SEED.termini = `## Termini e condizioni d'uso
 Questi Termini regolano l'uso dell'app e del sito di prenotazione di {{nome}} (di seguito "il Salone"), forniti da {{svil_nome}}, P.IVA {{svil_piva}}, con sede in {{svil_sede}} (di seguito "lo Sviluppatore"), nell'ambito del servizio Radix Salon. Registrandoti e usando il servizio dichiari di averli letti e di accettarli.
 
 ## 1. Il servizio
-L'app permette di consultare i servizi e il listino, vedere gli orari disponibili, prenotare, consultare e annullare i propri appuntamenti. Il servizio è gratuito. L'app non gestisce pagamenti: i servizi si pagano direttamente in salone.
+L'app permette di consultare i servizi e il listino, vedere gli orari disponibili, prenotare, consultare e annullare i propri appuntamenti e richiedere i pacchetti di servizi proposti dal Salone. Il servizio è gratuito. L'app non gestisce pagamenti: i servizi e i pacchetti si pagano direttamente in salone. I pacchetti seguono il regolamento dei pacchetti, consultabile nell'app.
 
 ## 2. Account
 - Per prenotare serve un account personale, creato con email e password o con Google.
